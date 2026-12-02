@@ -1,0 +1,57 @@
+# Nama world tujuan setelah mati
+afterlife-world: "Gladiator"
+
+# Nama world utama tempat pemain hidup kembali (jika tidak punya kasur/respawn anchor)
+respawn-world: "world"
+
+# Tampilkan pesan kematian di chat seperti kematian normal Minecraft
+broadcast-death-message: true
+
+# Durasi fase layar berkedip sebelum layar hitam penuh (detik)
+blink-duration-seconds: 5
+
+# Durasi tahan Shift (jongkok) untuk langsung menyerah saat layar berkedip (detik)
+give-up-hold-seconds: 3
+
+# Durasi animasi tertarik ke awan sebelum masuk ke world Gladiator (detik)
+ascent-duration-seconds: 3
+
+# Kecepatan naik ke awan per tick (blok/tick)
+ascent-speed: 0.35
+
+# Waktu tunggu di world Gladiator sebelum hidup kembali otomatis (detik)
+afterlife-wait-seconds: 30
+
+# Jika true, sisa waktu di Gladiator dijeda saat pemain keluar (logout) dan dilanjutkan saat masuk kembali.
+# Jika false, waktu tetap berjalan mundur meskipun pemain sedang offline.
+pause-afterlife-timer-offline: true
+
+# Batas ketinggian Y minimal di world Gladiator (jika jatuh, otomatis balik ke spawn Gladiator)
+afterlife-min-y: 0
+
+# Durasi kunci peti mayat khusus pemiliknya (detik). Setelah habis, siapa saja bisa membuka.
+corpse-lock-seconds: 180
+
+# Durasi mayat bertahan di dunia sebelum hilang otomatis (detik)
+corpse-despawn-seconds: 900
+
+# Pengaturan BossBar hitung mundur waktu hidup kembali saat pemain berada di world Gladiator
+bossbar:
+  enabled: true
+  title: "<aqua><bold>ALAM BAKA</bold> <gray>• <white>Hidup kembali dalam <yellow>{time} detik"
+  # Pilihan warna: PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+  color: "BLUE"
+  # Pilihan gaya bar: PROGRESS, NOTCHED_6, NOTCHED_10, NOTCHED_12, NOTCHED_20
+  style: "PROGRESS"
+
+messages:
+  no-permission: "<red>Kamu tidak memiliki izin untuk menggunakan perintah ini."
+  give-up-hint: "<gray>Tahan <yellow>SHIFT <gray>selama 3 detik untuk langsung menyerah..."
+  give-up-progress: "<red>Menyerah: <white>{bar}"
+  sent-to-afterlife: "<aqua>Jiwamu tertarik ke awan... Tunggu <yellow>{time} detik <aqua>untuk hidup kembali."
+  afterlife-countdown: "<gray>Hidup kembali dalam: <yellow>{time}d"
+  respawned: "<green>Kamu telah hidup kembali! Segera ambil barangmu di mayatmu."
+  revived-by-admin: "<green>Kamu telah dihidupkan kembali oleh <yellow>{admin}<green>!"
+  corpse-locked: "<red>Mayat ini masih terkunci untuk pemiliknya selama <yellow>{time} detik<red>!"
+  corpse-spawned: "<gray>Mayatmu tergeletak di <white>{x}, {y}, {z} <gray>(Terkunci selama {lock} detik)."
+  reloaded: "<green>Konfigurasi AfterlifeCorpse berhasil dimuat ulang!"

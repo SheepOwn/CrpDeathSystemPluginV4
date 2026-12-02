@@ -1,0 +1,22 @@
+name: AfterlifeCorpse
+version: 1.2.0
+main: id.afterlife.AfterlifePlugin
+api-version: '1.21'
+softdepend:
+  - PlaceholderAPI
+  - Multiverse-Core
+  - VoidGen
+commands:
+  crpdeath:
+    description: Perintah utama plugin AfterlifeCorpse
+    usage: /crpdeath <help|locate|revive|test|tp|unlock|clearcorpse|deaths|setspawn|reload>
+permissions:
+  crpdeath.admin:
+    description: Akses penuh ke semua perintah admin /crpdeath
+    default: op
+  crpdeath.locate:
+    description: Melihat lokasi mayat sendiri dengan /crpdeath locate
+    default: true
+  crpdeath.bypasslock:
+    description: Membuka peti mayat pemain lain yang masih terkunci
+    default: op
